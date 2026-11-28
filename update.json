@@ -1,1 +1,12 @@
-#soon
+{
+  "versionCode": 25,
+  "versionName": "1.3.21",
+  "downloadUrl": "https://github.com/juneannex/songraven/releases/download/app-v1.3.21/SongRaven_Karaoke_v1.3.21.apk",
+  "releaseNotes": [
+    "Aligns the four-second countdown with the first lyric line.",
+    "Adds automatic and manual stage selection and marks downloaded backgrounds.",
+    "Adds in-app update checks, APK downloads, and installation.",
+    "Refreshes the About screen."
+  ],
+  "minSdk": 26
+}
