@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.3.31",
+  "versionCode": 36,
+  "versionName": "1.3.32",
   "downloadUrl": "https://github.com/juneannex/songraven/releases/download/songrave/app-debug.apk",
   "releaseNotes": [
     "Aligns the four-second countdown with the first lyric line.",
